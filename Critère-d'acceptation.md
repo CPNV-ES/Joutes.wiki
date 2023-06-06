@@ -1,4 +1,4 @@
-# Liste des features importantes :
+# Liste des acceptations importantes :
 
 ### Utilisateurs
 
@@ -12,7 +12,7 @@
 - Un user peut rejoindre une équipe suite à une invitation (à confirmer avec M.Daflon)
 - Un user ne peut créer que 2 équipes (vu qu'il n'en rejoindra que 2)
 - Un user ne peut plus créer d'équipe une fois qu'il a rejoint deux équipes
-- Un user ne peut pas 
+- Un user ne peut pas supprimé un autre user de l'équipe (à moins d'avoir le rôle nécessaire , à confirmer)
 
 
 ### Event
@@ -33,7 +33,7 @@
 ### Les Sports
 
 - Les sports ont un maximum d'équipe (dépendant du nombre d'inscrit au joutes)
-- 
+- Les sport sont fixé au moment de la création de l'event
 
 
 
