@@ -2,7 +2,7 @@
 
 ### Inscription
 
-- Un user ne peut rejoindre que deux équipes. (Activité du matin et de l'après-midi)
+- Un user ne peut pas rejoindre plus deux équipes. (Activité du matin et de l'après-midi) (Si l'activité se passe sur la journée, une seule équipe)
 - Un user peut rejoindre une équipe suite à une invitation (à confirmer avec M.Daflon)
 - Un user ne peut créer que 2 équipes (vu qu'il n'en rejoindra que 2)
 - Un user ne peut plus créer d'équipe une fois qu'il a rejoint deux équipes
@@ -11,10 +11,10 @@
 
 ### Event
 
-- Un event part année
+- Un event par année
 - Un event à une date de fin et début d'inscription
 - Un event à des tournois
-- La DB d'un event est wipe à la fin de l'event (à confirmer avec M.Daflon)
+- La DB d'un event est wipe out à la fin de l'event (à confirmer avec M.Daflon)
 
 
 ### Tournois
