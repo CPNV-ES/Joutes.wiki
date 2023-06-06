@@ -1,5 +1,7 @@
 # Liste des acceptations importantes :
 
+Le code est uniquement en anglais, pas de franglish
+
 ### Utilisateurs
 
 - Se connecter via le login cpnv
