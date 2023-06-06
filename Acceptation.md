@@ -1,5 +1,11 @@
 # Liste des features importantes :
 
+### Utilisateurs
+
+- Se connecter via le login cpnv
+- 
+
+
 ### Inscription
 
 - Un user ne peut pas rejoindre plus deux équipes. (Activité du matin et de l'après-midi) (Si l'activité se passe sur la journée, une seule équipe)
@@ -20,5 +26,15 @@
 ### Tournois
 
 - Un tournoi appartient a un event
-- Chaque tournoi a des équipes
+- Chaque tournoi a des équipes (limité pour le déroulement des modèle)
 - Un tournoi suis un modèle (pool, élimination, phase de groupes...)
+- Un tournoi n'est pas forcément unique (matin/après-midi)
+
+### Les Sports
+
+- Les sports ont un maximum d'équipe (dépendant du nombre d'inscrit au joutes)
+- 
+
+
+
+
